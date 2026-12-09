@@ -47,7 +47,7 @@ jobs:
             | ConvertFrom-Json | Sort-Object startedAt -Descending)
 
           $preferredReleases = $releases | Where-Object {
-            $_.event -eq 'push' -and ($_.headBranch -eq 'master' -or $_.headBranch -match '^v\d+(?:\.\d+)?$')
+            $_.event -eq 'push' -and ($_.headBranch -eq 'main' -or $_.headBranch -match '^v\d+(?:\.\d+)?$')
           }
 
           if ($releases.length -eq 0) {

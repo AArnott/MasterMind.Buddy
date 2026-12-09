@@ -86,7 +86,7 @@ jobs:
         ```
         git fetch
         git checkout auto/libtemplateUpdate
-        git merge origin/master
+        git merge origin/main
         # resolve conflicts
         git commit
         git push
